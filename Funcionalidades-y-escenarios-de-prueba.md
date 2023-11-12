@@ -1,0 +1,1 @@
+Funcionalidades y escenarios de prueba
