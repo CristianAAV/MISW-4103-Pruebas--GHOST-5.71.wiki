@@ -1,3 +1,15 @@
+## VRT - Escenarios seleccionados:
+| Escenario   | Herramienta |
+|-------------|-------------|
+|             | ResembleJS  |
+|             | ResembleJS  |
+|             | ResembleJS  |
+| escenario09 | ResembleJS  |
+|             | BackstopJS  |
+|             | BackstopJS  |
+|             | BackstopJS  |
+|             | BackstopJS  |
+|             | BackstopJS  |
 ## Ejecucion de pruebas con cypress
 - Clonar el repositorio y dirigirse a la carpeta "e2e_ghost_cypress"
 - Instalar las dependencias con el comando "npm install"
