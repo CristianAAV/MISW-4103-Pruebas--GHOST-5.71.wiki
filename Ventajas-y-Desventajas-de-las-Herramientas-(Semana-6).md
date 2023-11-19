@@ -5,8 +5,8 @@
 * Es Fácil de integrar con otras herramientas
 ### Desventajas
 * No tiene un "reporteador" que genere los resultados automáticamente
-* En imágenes en las cuales solo varia el texto el analisis muestra una gra diferencia
-* Del mismo modo
+* En imágenes en las cuales solo varia el texto el análisis muestra una gran diferencia.
+* Del mismo modo las imágenes en las que varias colores de fondo el análisis muestra que existen diferencias.
 ## BackstopJS
 ### Ventajas
 * ventaja 1
