@@ -10,6 +10,10 @@
 |             | BackstopJS  |
 |             | BackstopJS  |
 |             | BackstopJS  |
+## GHOST
+- Crear el contenedor para la version 4.44 con el siguiente comando: docker run -d --name ghostv4 -e NODE_ENV=development -e url=http://localhost:3001 -p 3004:2368 ghost:4.44
+- Crear el contenedor para la version 571 con el siguiente comando: docker run -d --name ghostv5 -e NODE_ENV=development -e url=http://localhost:3001 -p 3005:2368 ghost:5.71
+- Crear las credenciales correspondientes en cada version, las mismas se colocaran en el archivo "e2e_ghost_cypress\cypress.config.js" en el siguiente paso.
 ## Ejecucion de pruebas con cypress
 - Clonar el repositorio y dirigirse a la carpeta "e2e_ghost_cypress"
 - Instalar las dependencias con el comando "npm install"
@@ -19,7 +23,7 @@
 - Si es necesario antes de ejecutar ambas pruebas, borrar el folder "vrt"
 - Para ejecutar las pruebas para la version 4, ejecute el siguiente comando: npx cypress run --env VERSION=4 --spec "cypress/e2e/4/*.cy.js"
 - Para ejecutar las pruebas para la version 5, ejecute el siguiente comando: npx cypress run --env VERSION=5 --spec "cypress/e2e/5/*.cy.js"
-- Podra darse cuenta de que en cada ejecucion se almacenan las imagenes en la carpeta "\vrt"
+- Las imagenenes correspondientes a cada prueba se almacenan en la carpeta "\vrt\[version_ghost]"
 
 ## Analisis de regresion visual con Resemble.js
 - Una vez clonado el repositorio dirigirse a la carpeta "vrt_resemble"
