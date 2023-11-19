@@ -1,15 +1,16 @@
 ## VRT - Escenarios seleccionados:
 | Escenario   | Herramienta |
 |-------------|-------------|
-|             | ResembleJS  |
-|             | ResembleJS  |
-|             | ResembleJS  |
+| escenario01 | ResembleJS  |
+| escenario03 | ResembleJS  |
+| escenario07 | ResembleJS  |
 | escenario09 | ResembleJS  |
-|             | BackstopJS  |
-|             | BackstopJS  |
-|             | BackstopJS  |
-|             | BackstopJS  |
-|             | BackstopJS  |
+| escenario12 | BackstopJS  |
+| escenario15 | BackstopJS  |
+| escenario16 | BackstopJS  |
+| escenario17 | BackstopJS  |
+| escenario18 | BackstopJS  |
+| escenario20 | BackstopJS  |
 ## GHOST
 - Crear el contenedor para la version 4.44 con el siguiente comando: docker run -d --name ghostv4 -e NODE_ENV=development -e url=http://localhost:3001 -p 3004:2368 ghost:4.44
 - Crear el contenedor para la version 571 con el siguiente comando: docker run -d --name ghostv5 -e NODE_ENV=development -e url=http://localhost:3001 -p 3005:2368 ghost:5.71
