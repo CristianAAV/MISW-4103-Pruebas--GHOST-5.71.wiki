@@ -1,7 +1,6 @@
 
 # [Pruebas automatizadas de extremo a extremo utilizando kraken y cypress sobre el cms ghost](https://github.com/CristianAAV/MISW-4103-Pruebas/wiki#pruebas-automatizadas-de-extremo-a-extremo-utilizando-kraken-y-cypress-sobre-el-cms-ghost)
-
+# [Funcionalidades y escenarios de prueba](https://github.com/CristianAAV/MISW-4103-Pruebas/wiki/Funcionalidades-y-escenarios-de-prueba)
 # [Ventajas y Desventajas de las Heramientas](https://github.com/CristianAAV/MISW-4103-Pruebas/wiki/Ventajas-y-Desventajas-de-las-Heramientas)
 # [Ventajas y Desventajas de las Heramientas (Semana 6)](https://github.com/CristianAAV/MISW-4103-Pruebas--GHOST-5.71/wiki/Ventajas-y-Desventajas-de-las-Herramientas-(Semana-6))
-# [Funcionalidades y escenarios de prueba](https://github.com/CristianAAV/MISW-4103-Pruebas/wiki/Funcionalidades-y-escenarios-de-prueba)
-
+# [Descripcion de la generacion de datos (Semana 7)](https://github.com/CristianAAV/MISW-4103-Pruebas--GHOST-5.71/wiki/Descripcion-de-la-Generacion-de-datos(Semana-7))
