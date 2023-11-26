@@ -11,9 +11,32 @@
 [Descripcion de la generacion de datos](https://github.com/CristianAAV/MISW-4103-Pruebas--GHOST-5.71/wiki/Descripcion-de-la-Generacion-de-datos(Semana-7))
 ## Registro de Incidencias 
 [Enlace de registro de incidencias](https://github.com/CristianAAV/MISW-4103-Pruebas--GHOST-5.71/issues)
+## Instalacion de Herramientas
+### Ghost
+* Instalar la imagen de ghost disponible en docker, la version utilizada es la 5.71, puede utilizar el siguiente comnado: 
+docker run -d --name ghostv4 -e NODE_ENV=development -e url=http://localhost:3001 -p 3005:2368 ghost:5.71
+* Abrir el enlace http://localhost:3005/ghost/#/dashboard y crear un usuario administrador.
+
+
+### Kraken-node
+* Tener instaldo Android SDK, Appium (como paquete "global"), NodeJS lts y java
+* Instalar el SDK de android
+    * Abrir Android Studio, seleccionar el SDK manager, en SDK tools, instalar: Android SDK Build-Tools, Android SDK comand line tools y Android SDK Platform-Tools
+    * En las variables de sistema crear una variable con los valores:	ANDROID_HOME (nombre), C:\Users\[USUARIO]\AppData\Local\Android\Sdk (Valor)
+    * En la variable PATH del sistema agregar las rutas para abd.exe y aapt.exe: "C:\Users\[USUARIO]\AppData\Local\Android\Sdk\platform-tools" y "C:\Users\[USUARIO]\AppData\Local\Android\Sdk\build-tools\29.0.3" respectivamente
+    * Instalar Java
+    * En las variables de sistema crear una variable con los valores: JAVA_HOME (nombre) y C:\Program Files\Java\jdk-[.....]\ (valor)
+    * Ejecutar el utilitario kraken-node doctor, y comprobar que no existan errores.
+
+### Cypress
+* Tener instaldo cypress (como paquete "global")
+
 ## Ejecucion del proyecto
 ### Pruebas con Datos A-Priori
-dasldkaslñd
+* Clonar el repositorio e ir a la carpeta "e2e_cypress"
+* Realizar la instalacion de dependencias con el comando "npm install"
+* Si desea generar nuevamente los datos "apriori", ejecutar: "node regenerar_data_pool_apriori.js", se copiaran los datos generados previamente en Mockaroo (archivos JSON) en la carpeta "fixtures"
+* Ejecutar individualmente cada prueba ubicado en el folder 
 ### Pruebas con Datos Aleatorios 
 dasda
 ### Pruebas con Datos Pesudo - Aleatorios 
