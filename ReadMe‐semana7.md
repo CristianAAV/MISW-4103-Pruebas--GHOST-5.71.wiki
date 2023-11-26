@@ -37,15 +37,15 @@ docker run -d --name ghostv4 -e NODE_ENV=development -e url=http://localhost:300
 * Realizar la instalacion de dependencias con el comando "npm install"
 * Actualizar las credenciales y la URL de ghost en el archivo cypress.config.js
 * Si desea generar nuevamente los datos "apriori", ejecutar: "node regenerar_data_pool_apriori.js", se copiaran los datos generados previamente en Mockaroo (archivos JSON) en la carpeta "fixtures"
-* Puede ejecutar individualmente cada prueba ubicado en el folder "apriori" con el siguiente comando: npx cypress run --env screenshot=true --spec "cypress/e2e/apriori/ARCHIVO-PRUEBA.cy.js"
-* O puede ejecutar todas las pruebas del folder "apriori" con el siguiente comando: npx cypress run --env screenshot=true --spec "cypress/e2e/apriori/*.cy.js"
+* Puede ejecutar individualmente cada prueba ubicado en el folder "apriori" con el siguiente comando: npx cypress run --spec "cypress/e2e/apriori/ARCHIVO-PRUEBA.cy.js"
+* O puede ejecutar todas las pruebas del folder "apriori" con el siguiente comando: npx cypress run --spec "cypress/e2e/apriori/*.cy.js"
 
 ### Pruebas con Datos Pesudo - Aleatorios 
 * Clonar el repositorio e ir a la carpeta "e2e_cypress"
 * Realizar la instalacion de dependencias con el comando "npm install"
 * Actualizar las credenciales y la URL de ghost en el archivo cypress.config.js
-* Puede ejecutar individualmente cada prueba ubicado en el folder "apriori" con el siguiente comando: npx cypress run --env screenshot=true --spec "cypress/e2e/pseudoaleatorio/ARCHIVO-PRUEBA.cy.js"
-* O puede ejecutar todas las pruebas del folder "apriori" con el siguiente comando: npx cypress run --env screenshot=true --spec "cypress/e2e/pseudoaleatorio/*.cy.js"
+* Puede ejecutar individualmente cada prueba ubicado en el folder "apriori" con el siguiente comando: npx cypress run --spec "cypress/e2e/pseudoaleatorio/ARCHIVO-PRUEBA.cy.js"
+* O puede ejecutar todas las pruebas del folder "apriori" con el siguiente comando: npx cypress run --spec "cypress/e2e/pseudoaleatorio/*.cy.js"
 
 ### Pruebas con Datos Aleatorios 
 dasda
