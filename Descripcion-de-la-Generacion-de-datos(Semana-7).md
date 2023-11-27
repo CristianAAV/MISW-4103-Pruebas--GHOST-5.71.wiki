@@ -1,9 +1,9 @@
 # Descripcion de la Generacion de datos:
 
 Para esta entrega se implementaron casos de prueba utilizando las siguientes estrategias de generacion de datos:
-* n casos de prueba implementadas con Cypress con la estrategia “pool de datos a-priori”
-* n casos de preuba implementadas con Cypress con la estrategia “pool de datos (pseudo) aleatorio dinámico”. 
-* n casos de preuba implementadas con Kraken con la estrategia “escenario aleatorio”.
+* 33 casos de prueba implementadas con Cypress con la estrategia “pool de datos a-priori”
+* 36 casos de preuba implementadas con Cypress con la estrategia “pool de datos (pseudo) aleatorio dinámico”. 
+* 51 casos de preuba implementadas con Kraken con la estrategia “escenario aleatorio”.
 
 A continuación, se detalla para cada caso la estrategia de generación de datos utilizada:
 
