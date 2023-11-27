@@ -47,6 +47,8 @@ docker run -d --name ghostv4 -e NODE_ENV=development -e url=http://localhost:300
 * Puede ejecutar individualmente cada prueba ubicado en el folder "apriori" con el siguiente comando: npx cypress run --spec "cypress/e2e/pseudoaleatorio/ARCHIVO-PRUEBA.cy.js"
 * O puede ejecutar todas las pruebas del folder "apriori" con el siguiente comando: npx cypress run --spec "cypress/e2e/pseudoaleatorio/*.cy.js"
 
-### Pruebas con Datos Aleatorios 
-dasda
-
+### Pruebas con Datos Aleatorios - Kraken
+Para ejecutarlo escriba el siguiente comando: "node ejecutarpruebas.js", para ejecutar las pruebas de kraken con datos aleatorios
+Este ejecuta y confirma el resultado de la prueba, pero la ejecucion es algo lenta si por algun motivo siente que no siguio ejecutando oprima una flecha en la consola donde esta ejecutando el comando.
+Si por algun motivo la ejecucion del codigo se cancela o se traba y cierras la ejecucion es importante validar que en la carpeta ...\MISW-4103-Pruebas\e2e_ghost_kraken\features no existan archivos con la extencion .feature ya que de lo contrario el kraken no podra ejecutarse correctamente con el script desarrollado (adicional verificar no existan members creados).
+Es necesario ejecutar las pruebas de forma secuencial incrementalmente, si desea validar un test de forma individual debe dirigirse a la carpeta ...\MISW-4103-Pruebas\e2e_ghost_kraken\features\_all_features. Seleccionar la prueba que desea ejecutar copiarlo y pegarlo en ...\MISW-4103-Pruebas\e2e_ghost_kraken\features. Ejecutarlo con el comando: npx kraken-node run.
