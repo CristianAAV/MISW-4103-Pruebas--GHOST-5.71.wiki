@@ -1,4 +1,4 @@
-# MISW-4103-Pruebas Grupo 11 (Escenarios de validación de datos haciendo uso de estrategias y herramientas para generación de datos)
+# MISW-4103-Pruebas Grupo 15 (Escenarios de validación de datos haciendo uso de estrategias y herramientas para generación de datos)
 ## Integrantes
 | Nombre | email |
 | --------- | --------- |
