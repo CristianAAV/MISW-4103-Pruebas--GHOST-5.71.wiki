@@ -9,6 +9,8 @@
 
 ## Estrategia de Generacion de datos
 [Descripcion de la generacion de datos](https://github.com/CristianAAV/MISW-4103-Pruebas--GHOST-5.71/wiki/Descripcion-de-la-Generacion-de-datos(Semana-7))
+## Descripcion de Escenarios
+[Descripcion de Escenarios](https://github.com/CristianAAV/MISW-4103-Pruebas--GHOST-5.71/wiki/Descripcion-de-Escenarios(Semana-7))
 ## Registro de Incidencias 
 [Enlace de registro de incidencias](https://github.com/CristianAAV/MISW-4103-Pruebas--GHOST-5.71/issues)
 ## Instalacion de Herramientas
